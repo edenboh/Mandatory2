@@ -1,0 +1,12 @@
+URL: https://github.com/edenboh/Mandatory2/blob/main/ExercisesXp.py
+suggestions for improvement:
+- The code is generally well-structured, but adding comments to separate the exercises would improve readability.
+- Consider using more descriptive variable names for better clarity (e.g., `user_name` instead of `name` in Exercise 6).
+- In exercise 9, adding input validation to ensure that the user enters numbers would make the code more robust.
+- The price printing in exercise 8 and 9 can use f-strings for better readability.
+Brief justification:
+- correctness: The code accurately and completely addresses each exercise as described in the chapter content. All instructions are followed, and the code produces the expected output.
+- readability: The code is mostly readable, with clear variable names and straightforward logic. However, adding more comments and using more descriptive variable names would enhance readability further.
+- performance: The code's performance is efficient for the given tasks. The loops and operations are optimized for the scale of the problems.
+- security: The code appears secure. The name input in exercise 6 does a basic check to make sure the input is valid. User inputs for age/price are not executed or eval'd and only parsed as strings. Ensuring that user inputs are properly validated and sanitized could prevent potential issues.
+
