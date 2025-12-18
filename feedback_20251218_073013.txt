@@ -1,0 +1,10 @@
+URL: https://github.com/edenboh/Mandatory2/blob/main/DailyChallence.py
+suggestions for improvement:
+- Consider adding comments to explain the purpose of each section of code, especially the loops and conditional statements.
+- Use more descriptive variable names. For example, `nb` could be `number`, and `myString` could be `input_string`.
+Brief justification:
+- correctness: The code accurately implements both challenges. Challenge 1 correctly generates a list of multiples based on user input, and Challenge 2 effectively removes consecutive duplicate letters from a string, as described in the instructions. The code uses the specified key Python topics: `input()`, loops, lists, strings, and conditional statements, thus aligning perfectly with the Chapter Content/Questions.
+- readability: The code is generally readable, but could benefit from more descriptive variable names and comments to improve clarity.  The logic is straightforward and easy to follow.
+- performance: The code's performance is efficient for the given problem sizes. The loops iterate a reasonable number of times, and string operations are performed directly without unnecessary overhead.
+- security: The code uses `int(input())` which is a good practice to ensure the inputs are integers as expected. Similarly, `str(input())` ensures that the input for the string is in string format. This adds a basic level of security by handling potential type errors.
+
